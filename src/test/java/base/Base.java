@@ -54,8 +54,7 @@ public class Base {
 		 
 		 return driver;
 		
-	}
-	
+	}	
 	public String generateEmailWithTimeStamp() {
 		return "amotoori"+new Date().toString().replaceAll("\\s","_").replaceAll("\\:","_")+"@gmail.com";
 	}

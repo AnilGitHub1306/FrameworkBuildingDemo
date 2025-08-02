@@ -9,8 +9,8 @@
           <include name="teardown"/>
           <include name="verifyLoginWithValidCredentials"/>
           <include name="verifyLoginWithInvalidCredentials"/>
-          <include name="setup"/>
           <include name="verifyLoginWithoutCredentials"/>
+          <include name="setup"/>
           <include name="verifyLoginWithValidEmailAndInvalidPassword"/>
         </methods>
       </class> <!-- tests.Login -->
